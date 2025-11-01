@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Promociones • Ferretería 9 de Julio</title>
+  <meta name="description" content="Calculá tu ahorro: 50% en el segundo, 3x2 y 10% desde $30.000.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="site">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="Logo"><h1>Ferretería 9 de Julio</h1></a>
+      <nav aria-label="principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="promociones.html" aria-current="page">Promociones</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h3>Promociones vigentes</h3>
+      <p class="lead">Armá tu pedido, elegí cantidades y mirá cuánto ahorrás con cada promo.</p>
+
+      <div class="card">
+        <h4>Elegí productos</h4>
+        <p class="helper">Agregá filas, cambiá cantidades y se recalcula solo.</p>
+        <table class="table" aria-describedby="ayuda-tabla">
+          <thead><tr><th>Producto</th><th>Precio</th><th>Cantidad</th><th>Quitar</th></tr></thead>
+          <tbody id="carrito-rows"></tbody>
+        </table>
+        <div class="mt-3">
+          <button class="badge" id="agregar-fila">+ Agregar producto</button>
+          <span id="ayuda-tabla" class="helper">Actualiza en tiempo real.</span>
+        </div>
+        <div class="result"><span class="tag" id="total-sin">Total sin descuento: $ 0</span></div>
+      </div>
+
+      <div class="grid mt-3">
+        <div class="card col-4">
+          <h4>Promo 1: 50% en el segundo</h4>
+          <p class="helper">Llevando 2 iguales, la segunda unidad al 50%.</p>
+          <div class="result">
+            <span class="tag" id="p1-desc">Descuento: $ 0</span>
+            <span class="tag" id="p1-fin">Total con promo: $ 0</span>
+          </div>
+        </div>
+        <div class="card col-4">
+          <h4>Promo 2: 3x2 seleccionados</h4>
+          <p class="helper">Aplica a Herramientas y Pinturería. Cada 3, pagás 2.</p>
+          <div class="result">
+            <span class="tag" id="p2-desc">Descuento: $ 0</span>
+            <span class="tag" id="p2-fin">Total con promo: $ 0</span>
+          </div>
+        </div>
+        <div class="card col-4">
+          <h4>Promo 3: 10% desde $30.000</h4>
+          <p class="helper">Si el total supera $30.000, 10% off.</p>
+          <div class="result">
+            <span class="tag" id="p3-desc">Descuento: $ 0</span>
+            <span class="tag" id="p3-fin">Total con promo: $ 0</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="alert mt-4">Las promos no se combinan. Calculamos cada una por separado para comparar.</p>
+    </div>
+  </main>
+
+  <footer class="site">
+    <div class="container footer-inner">
+      <small>© 2025 Ferretería 9 de Julio</small>
+      <div class="footer-links">
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="promociones.js"></script>
+</body>
+</html>
